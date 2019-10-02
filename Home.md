@@ -39,35 +39,35 @@ La aplicación está compilada en java sdk 8 o mayor; contiene los siguientes m�
 
 2. Método saveFile: método utilizado para guardar la noticias obtenidas en la opción 1 y 2 de la app, pregunta cuántas publicaciones desea guardar
 
-Este método tiene 3 parametros, un string para guardar el nombre del archivo donde se escribiran las publicaciones, un list donde estan las publicaciones obtenidas de feeds o de wall, y el objeto scaner para leer desde el teclado 
+Este método tiene 3 parámetros, un string para guardar el nombre del archivo donde se escribirán las publicaciones, un list donde están las publicaciones obtenidas de feeds o de wall, y el objeto scanner para leer desde el teclado 
 
 - variable string option para guardar la opción Sí o No el archivo con las publicaciones
 - variable int n para obtener el número de publicaciones del usuario
 
-Al final de que se leyeron las publicaciones se usa el método savePostsToFile de la clase static util  para guardar el archivo txt  con los datos
+Al final de que se leyeron las publicaciones se usa el método savePostsToFile de la clase static util  para guardar el archivo txt con los datos
 
-**Util: clase static con métodos que no ayudaran a leer propiedades, escribirlas y ademas configurar la aplicación**
+**Util: clase static con métodos que no ayudarán a leer propiedades, escribirlas y ademas configurar la aplicación**
 
 - método loadConfigFile carga los datos del archivo de config con los datos iniciales del programa si el archivo no existe lo crea, retorna un objeto con las configuraciones 
 - método configTokens configura los datos del archivo de configuración manual, pide cada valor para introducirlo desde el teclado
 - método saveProperties guarda las propiedades obtenidas de la configuración en el archivo de configuración
-- método configFacebook realiza la intancia del objeto para consumir las funciones del api facebook4j de java
+- método configFacebook realiza la instancia del objeto para consumir las funciones del api facebook4j de java
 - método savePostsToFile guarda el archivo de texto en el disco con las n publicaciones seleccionadas por el usuario
 
 ### Guías
 **Para configurar  la aplicación  es necesario seleccionar la opción 0 al ejecutar la aplicación**
-1. para correr el programa en archivo jar debemos tener instalado minimo java jdk 8
-2. abrir una consola de comandos en donde se encuentra en el archivo jar y ejecutar la siguiente comando java -jar fbcmd4j.jar
+1. para correr el programa en archivo jar debemos tener instalado mínimo java jdk 8
+2. abrir una consola de comandos en donde se encuentra el archivo jar y ejecutar el siguiente comando java -jar fbcmd4j.jar
 3. al seleccionar la opción 0 les pedirá que ingresen a la siguiente liga https://www.facebook.com/device e ingresen el código que se les mostrará en la pantalla
 4. El programa les da 15 segundos para que realicen este paso, si lo realizan en tiempo y forma les aparecerá un mensaje que la configuración del cliente fue exitosa
 
 **Para generar el Archivo Jar desde el compilador seguir los siguientes pasos**
-1. el programa debe compilar si errores 
+1. el programa debe compilar sin errores 
 2. click derecho en el proyecto y seleccionar export
 3. seleccionar la opción java y dentro de ella Runnable Jar File
-4. seleccionar el directorio donde se guardara el archivo Jar
+4. seleccionar el directorio donde se guardará el archivo Jar
 5. Seleccionar la opción para que se compile todo el archivo en un solo jar sin archivos adicionales
-6. Dar finish para guardar todos los cambios y se generara el archivo Jar
+6. Dar finish para guardar todos los cambios y se generará el archivo Jar
 
 
 
