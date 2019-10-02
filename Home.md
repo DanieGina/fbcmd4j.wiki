@@ -1,13 +1,13 @@
 ## Acerca de
-fbcmd4j es un proyecto creado para utilizar la libreria facebook4j para poder acceder agraph de la api de Facebook para  java con metodos y fuciones predeterminadas
-La aplicacion esta compilada en java sdk 8 o mayor contine los siguientes metodos:
+fbcmd4j es un proyecto creado para utilizar la librería facebook4j para poder acceder a graph de la api de Facebook para java con métodos y funciones predeterminadas.
+La aplicación está compilada en java sdk 8 o mayor; contiene los siguientes métodos:
 
-* Configurar cliente: permite la configuracion de la app con la sesion del usuario
-* Obtener feeds: obtiene las feeds del usuario y permite guardar en un archivo de texto las ultimas  publicaciones que el usuario requiera
-* Obtener wall: obtiene el wall del usuario y permite guardar en un archivo de texto las ultimas  publicaciones que el usuario requiera
+* Configurar cliente: permite la configuración de la app con la sesión del usuario
+* Obtener feeds: obtiene las feeds del usuario y permite guardar en un archivo de texto las últimas  publicaciones que el usuario requiera
+* Obtener wall: obtiene el wall del usuario y permite guardar en un archivo de texto las últimas  publicaciones que el usuario requiera
 * Publicar estado: permite publicar un estado en el wall del usuario
-* Publicar link: permite publicar una url con la descripcion que el usuario teclee
-* Salir de la aplicacion: permite salir de la 
+* Publicar link: permite publicar una url con la descripción que el usuario teclee
+* Salir de la aplicación: permite salir de la aplicación
 
 ## Proyecto
 
@@ -16,25 +16,32 @@ La aplicacion esta compilada en java sdk 8 o mayor contine los siguientes metodo
 
 
 ### Clases
-* Main: clase principal para inicializar el menu
-1. Metodo Main: metodo principal para elegir el menu y ejecutar cada una de las opciones que se requieren
+* Main: clase principal para inicializar el menú
+1. Método Main: método principal para elegir el menú y ejecutar cada una de las opciones que se requieren
 
-- se declara el objeto logger para guardar el en el log todo el traking de la aplicacion
+- se declara el objeto logger para guardar el en el log todo el tracking de la aplicación
 - variable string static CONFIG_DIR para declarar la ruta del archivo de propiedades
 - variable string static CONFIG_FILE para declarar el nombre del archivo de propiedades
-- objeto props donde estan las propiedades de la aplicacion estas se regeneran con la opcion 0 de programa
-- objeto fb donde esta la conexion al api de facebook
-- objeto scan es donde se instancia las funciones para leer del teclado
+- objeto props donde están las propiedades de la aplicación, éstas se regeneran con la opción 0 de programa
+- objeto fb donde esta la conexión al api de facebook
+- objeto scan es donde se instancían las funciones para leer del teclado
 - variable string dato para capturar los datos del teclado
-- variable int option para guardar la opcion capturada en el teclado
-- variable string userId para guardar el id del usuario logeado en el api de facebook
+- variable int option para guardar la opción capturada en el teclado
+- variable string userId para guardar el id del usuario loggeado en el api de facebook
 - lista feeds para guardar los feeds obtenidos del api de facebook
 - lista wall para guardar las publicaciones obtenidas de facebook
 
+- getFeed función para obtener los datos de los feeds del usuario
+- getPosts función para obtener el wall del usuario
+- postStatusMessage función para publicar un estado en el wall del usuario
+- postLink función para publicar un link con descripción en el wall del usuario
 
 
-2. Metodo saveFile: metodo utilizado para guardar la noticias obtenidas en la opcion 1 y 2 de la app, pregunta cuantas publicaciones desea guardar
- 
+2. Método saveFile: método utilizado para guardar la noticias obtenidas en la opción 1 y 2 de la app, pregunta cuántas publicaciones desea guardar
 
+este método tiene 3 parametros, un string para guardar el nombre del archivo donde se escribiran las publicaciones, un list donde estan las publicaciones obtenidas de feeds o de wall, y el objeto scaner para leer desde el teclado 
+
+- variable string option para guardar la opción Sí o No el archivo con las publicaciones
+- variable int n para obtener el número de publicaciones del usuario
 
 
