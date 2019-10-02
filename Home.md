@@ -12,5 +12,6 @@ La aplicacion esta compilada en java sdk 8 o mayor contine los siguientes metodo
 ### Proyecto
 
 * Diagrama de flujo del proyecto
+![Diagrama 1](https://github.com/DanieGina/fbcmd4j/blob/master/Screen%20Shot%202019-10-01%20at%209.11.42%20PM.png)
 
 
