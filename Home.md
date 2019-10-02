@@ -16,7 +16,7 @@ La aplicación está compilada en java sdk 8 o mayor; contiene los siguientes m�
 
 
 ### Clases
-* Main: clase principal para inicializar el menú
+**Main: clase principal para inicializar el menú**
 1. Método Main: método principal para elegir el menú y ejecutar cada una de las opciones que se requieren
 
 - se declara el objeto logger para guardar el en el log todo el tracking de la aplicación
@@ -39,9 +39,19 @@ La aplicación está compilada en java sdk 8 o mayor; contiene los siguientes m�
 
 2. Método saveFile: método utilizado para guardar la noticias obtenidas en la opción 1 y 2 de la app, pregunta cuántas publicaciones desea guardar
 
-este método tiene 3 parametros, un string para guardar el nombre del archivo donde se escribiran las publicaciones, un list donde estan las publicaciones obtenidas de feeds o de wall, y el objeto scaner para leer desde el teclado 
+Este método tiene 3 parametros, un string para guardar el nombre del archivo donde se escribiran las publicaciones, un list donde estan las publicaciones obtenidas de feeds o de wall, y el objeto scaner para leer desde el teclado 
 
 - variable string option para guardar la opción Sí o No el archivo con las publicaciones
 - variable int n para obtener el número de publicaciones del usuario
 
+Al final de que se leyeron las publicaciones se usa el método savePostsToFile de la clase static util  para guardar el archivo txt  con los datos
 
+**Util: clase static con métodos que no ayudaran a leer propiedades, escribirlas y ademas configurar la aplicación**
+
+- método loadConfigFile carga los datos del archivo de config con los datos iniciales del programa si el archivo no existe lo crea, retorna un objeto con las configuraciones 
+- método configTokens configura los datos del archivo de configuración manual, pide cada valor para introducirlo desde el teclado
+- método saveProperties guarda las propiedades obtenidas de la configuración en el archivo de configuración
+- método configFacebook realiza la intancia del objeto para consumir las funciones del api facebook4j de java
+- método savePostsToFile guarda el archivo de texto en el disco con las n publicaciones seleccionadas por el usuario
+
+###Guías
