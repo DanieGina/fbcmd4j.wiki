@@ -54,4 +54,20 @@ Al final de que se leyeron las publicaciones se usa el método savePostsToFile d
 - método configFacebook realiza la intancia del objeto para consumir las funciones del api facebook4j de java
 - método savePostsToFile guarda el archivo de texto en el disco con las n publicaciones seleccionadas por el usuario
 
-###Guías
+### Guías
+**Para configurar  la aplicación  es necesario seleccionar la opción 0 al ejecutar la aplicación**
+1. para correr el programa en archivo jar debemos tener instalado minimo java jdk 8
+2. abrir una consola de comandos en donde se encuentra en el archivo jar y ejecutar la siguiente comando java -jar fbcmd4j.jar
+3. al seleccionar la opción 0 les pedirá que ingresen a la siguiente liga https://www.facebook.com/device e ingresen el código que se les mostrará en la pantalla
+4. El programa les da 15 segundos para que realicen este paso, si lo realizan en tiempo y forma les aparecerá un mensaje que la configuración del cliente fue exitosa
+
+**Para generar el Archivo Jar desde el compilador seguir los siguientes pasos**
+1. el programa debe compilar si errores 
+2. click derecho en el proyecto y seleccionar export
+3. seleccionar la opción java y dentro de ella Runnable Jar File
+4. seleccionar el directorio donde se guardara el archivo Jar
+5. Seleccionar la opción para que se compile todo el archivo en un solo jar sin archivos adicionales
+6. Dar finish para guardar todos los cambios y se generara el archivo Jar
+
+
+
